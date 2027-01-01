@@ -15,6 +15,10 @@
   --muted-foreground: #5c5c5c;
   --border: #111111;
   --radius: 1.5rem;
+
+  /* Families self-hosted in app/fonts.css (see public/fonts/). */
+  --font-cairo: "Cairo Variable", "Cairo", sans-serif;
+  --font-lalezar: "Lalezar", "Cairo Variable", sans-serif;
 }
 
 @theme inline {
